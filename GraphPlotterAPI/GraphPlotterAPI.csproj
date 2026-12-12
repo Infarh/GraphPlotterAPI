@@ -11,7 +11,7 @@
     <PackageReference Include="MathCore" Version="0.0.61" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="6.0.1" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="6.0.1" />
-    <PackageReference Include="Microsoft.Identity.Web" Version="1.22.3" />
+    <PackageReference Include="Microsoft.Identity.Web" Version="3.16.0" />
     <PackageReference Include="OxyPlot.Core.Drawing" Version="2.1.0" />
     <PackageReference Include="OxyPlot.ImageSharp" Version="2.1.0" />
     <PackageReference Include="QRCoder" Version="1.4.3" />
